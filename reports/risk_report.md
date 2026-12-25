@@ -23,7 +23,7 @@ VaR is not a maximum possible loss.
 ## Volatility regime
 
 - 30-day volatility: **€31.26/MWh**
-- 90-day volatility: **€47.48/MWh**
+- 90-day volatility: **€47.44/MWh**
 - Regime: **CALM**
 
 ## Absolute price-shock stresses
@@ -41,12 +41,6 @@ VaR is not a maximum possible loss.
 - VaR-derived maximum: **194 MWh**
 - Separate volume maximum: **2,000 MWh**
 - Binding maximum: **194 MWh**
-
-## Latest model forecast
-
-- Target date: **2026-12-25**
-- Forecast daily peak: **€176.49/MWh**
-- Forecast firm residual demand: **333,620 MWh**
 
 ## Limitations
 
