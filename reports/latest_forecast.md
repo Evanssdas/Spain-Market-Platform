@@ -1,23 +1,23 @@
 # Spain Next-Day Forecast
 
-_Generated 2026-12-29T17:18:58.512982+00:00. Forecasts are model outputs, not market observations._
+_Generated 2026-12-30T17:02:20.075845+00:00. Forecasts are model outputs, not market observations._
 
 | Item | Forecast |
 |---|---:|
-| Target date | **2026-12-30** |
+| Target date | **2026-12-31** |
 | Issue timing | **post_auction** |
-| Demand | 711,765 MWh |
-| Wind | 127,467 MWh |
-| Solar | 54,159 MWh |
-| Nuclear | 168,984 MWh |
-| Hydro | 105,122 MWh |
-| Variable residual demand | 530,139 MWh |
-| Firm residual demand | 361,154 MWh |
-| Daily peak price | **€180.22/MWh** |
+| Demand | 675,209 MWh |
+| Wind | 294,513 MWh |
+| Solar | 96,733 MWh |
+| Nuclear | 172,333 MWh |
+| Hydro | 78,368 MWh |
+| Variable residual demand | 283,963 MWh |
+| Firm residual demand | 111,630 MWh |
+| Daily peak price | **€121.33/MWh** |
 
 ## Model identity
 
-- Forecast ID: `841d6de24bbd903a`
+- Forecast ID: `3afcf07b653816bb`
 - Model version: `20260724T013523Z`
 - Training data end: `2026-07-23`
 
