@@ -6,8 +6,8 @@ _Observed OMIE prices plus an illustrative paper position._
 
 | Item | Value | Type |
 |---|---:|---|
-| Latest observed daily peak | €220.00/MWh | market data |
-| 30-day volatility of daily changes | €39.31/MWh | calculated |
+| Latest observed daily peak | €106.16/MWh | market data |
+| 30-day volatility of daily changes | €44.27/MWh | calculated |
 | Paper position | long 100 MWh | assumption |
 | Paper capital | €500,000 | assumption |
 | 95% VaR appetite | €10,000 | assumption |
@@ -16,14 +16,14 @@ _Observed OMIE prices plus an illustrative paper position._
 
 | Position | VaR 95% | VaR 99% |
 |---|---:|---:|
-| Long 100 MWh | €6,466 | €9,145 |
+| Long 100 MWh | €7,281 | €10,298 |
 
 VaR is not a maximum possible loss.
 
 ## Volatility regime
 
-- 30-day volatility: **€39.31/MWh**
-- 90-day volatility: **€50.67/MWh**
+- 30-day volatility: **€44.27/MWh**
+- 90-day volatility: **€52.50/MWh**
 - Regime: **NORMAL**
 
 ## Absolute price-shock stresses
@@ -38,9 +38,9 @@ VaR is not a maximum possible loss.
 
 ## Position sizing
 
-- VaR-derived maximum: **155 MWh**
+- VaR-derived maximum: **137 MWh**
 - Separate volume maximum: **2,000 MWh**
-- Binding maximum: **155 MWh**
+- Binding maximum: **137 MWh**
 
 ## Limitations
 
